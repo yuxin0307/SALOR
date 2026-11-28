@@ -1,0 +1,11 @@
+# Install torch, torchvision and mmcv separately as described in README.md.
+mmengine==0.8.4
+mmsegmentation==1.1.1
+numpy==1.26.4
+opencv-python==4.11.0.86
+ftfy==6.3.1
+regex==2026.5.9
+tqdm>=4.65
+Pillow==12.2.0
+yapf==0.40.1
+setuptools<81

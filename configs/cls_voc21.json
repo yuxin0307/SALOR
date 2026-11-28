@@ -1,0 +1,123 @@
+{
+    "aeroplane": [
+        "propeller",
+        "fuselage",
+        "jet engine",
+        "tail fin"
+    ],
+    "bicycle": [
+        "bicycle pedal",
+        "bicycle handlebar",
+        "bicycle saddle",
+        "spoke"
+    ],
+    "bird": [
+        "bird leg",
+        "beak",
+        "tail feather",
+        "feather"
+    ],
+    "boat": [
+        "sail",
+        "anchor",
+        "rudder",
+        "hull"
+    ],
+    "bottle": [
+        "bottle body",
+        "bottle label",
+        "shoulder",
+        "cork"
+    ],
+    "bus": [
+        "bus door",
+        "bus wheel",
+        "window",
+        "side mirror"
+    ],
+    "car": [
+        "car door",
+        "license plate",
+        "windshield",
+        "grille"
+    ],
+    "cat": [
+        "cat ear",
+        "fur",
+        "paw",
+        "eye"
+    ],
+    "chair": [
+        "chair seat",
+        "chair leg",
+        "chair backrest",
+        "cushion"
+    ],
+    "cow": [
+        "cow ear",
+        "udder",
+        "snout",
+        "tail"
+    ],
+    "diningtable": [
+        "tablecloth",
+        "tabletop",
+        "table edge",
+        "drawer"
+    ],
+    "dog": [
+        "dog ear",
+        "tongue",
+        "paw",
+        "collar"
+    ],
+    "horse": [
+        "horse ear",
+        "hoof",
+        "mane",
+        "muzzle"
+    ],
+    "motorbike": [
+        "motorbike seat",
+        "fuel tank",
+        "exhaust pipe",
+        "headlight"
+    ],
+    "person": [
+        "face",
+        "arm",
+        "foot",
+        "torso"
+    ],
+    "pottedplant": [
+        "flowerpot",
+        "plant leaf",
+        "flower",
+        "petal"
+    ],
+    "sheep": [
+        "wool",
+        "sheep ear",
+        "sheep horn",
+        "fleece"
+    ],
+    "sofa": [
+        "sofa leg",
+        "sofa cushion",
+        "sofa backrest",
+        "upholstery"
+    ],
+    "train": [
+        "train door",
+        "train window",
+        "train wheel",
+        "locomotive"
+    ],
+    "tvmonitor": [
+        "screen",
+        "remote control",
+        "bezel",
+        "cable"
+    ],
+    "background": []
+}
