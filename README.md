@@ -49,8 +49,6 @@ Existing CLIP-based segmentation methods often suffer from fragmented intra-obje
 
 ### Quantitative Comparison
 
-\*  Avg. is the unweighted mean across the eight settings. VOC21, PC60, and Object include background; the other five settings exclude background. Bold denotes the best result in each column among the displayed methods.
-
 SALOR improves average mIoU over the reproduced NACLIP baseline by **2.0 percentage points** and over SFP by **1.8 percentage points**. It also achieves **66.2% average pixel accuracy**, compared with 64.9% for both NACLIP and SFP (Table II).
 
 ### Qualitative Comparison
@@ -77,18 +75,6 @@ cd SALOR
 The paper uses pretrained OpenAI CLIP and MMSegmentation's `IoUMetric` for evaluation. The reported experiments were conducted on an NVIDIA A100 80GB PCIe GPU with a batch size of 1. This is the reported experimental hardware, not a minimum GPU memory requirement.
 
 <!-- TODO: Add the tested Python, PyTorch, CUDA, and MMSegmentation versions and the actual dependency installation commands. -->
-
-
-### Inference and Evaluation
-
-Use the pretrained CLIP backbone and the fixed category–part knowledge base to run inference. The reported evaluation uses single-scale, whole-image inference without test-time flipping, sliding-window inference, or mask post-processing such as PAMR or DenseCRF.
-
-The exact installation, inference, and evaluation commands should follow the released implementation and its configuration files.
-
-<!-- TODO: Insert verified commands for single-image inference, benchmark evaluation, and optional knowledge-base construction. -->
-
-
-For reproducibility, the longer/shorter image-side limits are (2048, 336) pixels for all settings except Cityscapes, which uses (2048, 560). Images are resized while preserving their aspect ratios. See Appendix A–C of the paper for the full evaluation protocol and parameter settings.
 
 
 ## Citation
