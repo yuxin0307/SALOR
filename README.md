@@ -195,7 +195,7 @@ Our work builds upon pretrained [CLIP](https://github.com/openai/CLIP), [MMSegme
 
 For questions about SALOR, please open an issue in this repository or contact the corresponding authors:
 
-- Yisong Wang: `yswang@gzu.edu.cn`
 - Shiming Chen: `gchenshiming@gmail.com`
+- Yisong Wang: `yswang@gzu.edu.cn`
 
 <!-- TODO: Add the confirmed open-source license and a link to the LICENSE file. -->
