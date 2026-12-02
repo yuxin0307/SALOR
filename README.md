@@ -93,18 +93,6 @@ SALOR improves average mIoU over the reproduced NACLIP baseline by **2.0 percent
 
 SALOR produces more complete object regions, more coherent spatial structures, and fewer fragmented predictions in the illustrated examples.
 
-### Component Ablation
-
-| PRF | GRP | PNSR | VOC21 | PC60 | Stuff |
-|:--:|:--:|:--:|--:|--:|--:|
-| — | — | — | 58.9 | 32.2 | 23.2 |
-| ✓ | — | — | 59.7 | 32.5 | 23.6 |
-| — | ✓ | — | 60.1 | 32.7 | 23.5 |
-| ✓ | ✓ | — | 60.6 | 33.1 | 23.8 |
-| — | — | ✓ | 61.1 | 33.3 | 23.7 |
-| ✓ | ✓ | ✓ | **62.3** | **35.2** | **24.3** |
-
-Results are reported in mIoU (%). The baseline is the reduced NACLIP configuration used in Table III of the paper.
 
 ## Getting Started
 
@@ -121,22 +109,6 @@ The paper uses pretrained OpenAI CLIP and MMSegmentation's `IoUMetric` for evalu
 
 <!-- TODO: Add the tested Python, PyTorch, CUDA, and MMSegmentation versions and the actual dependency installation commands. -->
 
-### Dataset Preparation
-
-SALOR is evaluated on eight settings derived from six segmentation datasets. Prepare the corresponding validation splits using the dataset paths expected by the implementation.
-
-| Setting | Dataset / split | Images | Classes | Background |
-|:--|:--|--:|--:|:--:|
-| VOC21 | PASCAL VOC 2012 val | 1,449 | 21 | Yes |
-| VOC20 | PASCAL VOC 2012 val | 1,449 | 20 | No |
-| PC60 | PASCAL Context 2010 val | 5,105 | 60 | Yes |
-| PC59 | PASCAL Context 2010 val | 5,105 | 59 | No |
-| Object | COCO-Object val2017 | 5,000 | 81 | Yes |
-| Stuff | COCO-Stuff val2017 | 5,000 | 171 | No |
-| City | Cityscapes val | 500 | 19 | No |
-| ADE | ADE20K validation | 2,000 | 150 | No |
-
-<!-- TODO: Add dataset download/preparation commands, the expected directory layout, and configuration paths. -->
 
 ### Inference and Evaluation
 
@@ -146,26 +118,6 @@ The exact installation, inference, and evaluation commands should follow the rel
 
 <!-- TODO: Insert verified commands for single-image inference, benchmark evaluation, and optional knowledge-base construction. -->
 
-## Implementation Details
-
-| Setting | Default value |
-|:--|:--|
-| CLIP backbone | ViT-B/16 |
-| Additional evaluated backbones | ViT-B/32, ViT-L/14 |
-| Relation fusion coefficient (γ) | 0.5 |
-| Gaussian spatial width (σΩ) | 5 patches |
-| Boundary graph | RGB-weighted 8-neighbor |
-| Boundary decay (λB) | 4 |
-| Random-walk propagation | 0.5A + 0.3A² + 0.2A³ |
-| Residual propagation coefficient (αv) | 0.85 |
-| Maximum parts per class | 4 |
-| Part-response mixing coefficient (αp) | 0.7 |
-| Part-response offset (βp) | 0.5 |
-| Logical constraint weight (λu) | 0.2 |
-| Anchoring weight (λa) | 1.0 |
-| Logical refinement steps (T) | 3 |
-| Update step size (η) | 0.1 |
-| Batch size / default seed | 1 / 42 |
 
 For reproducibility, the longer/shorter image-side limits are (2048, 336) pixels for all settings except Cityscapes, which uses (2048, 560). Images are resized while preserving their aspect ratios. See Appendix A–C of the paper for the full evaluation protocol and parameter settings.
 
@@ -195,7 +147,7 @@ Our work builds upon pretrained [CLIP](https://github.com/openai/CLIP), [MMSegme
 
 For questions about SALOR, please open an issue in this repository or contact the corresponding authors:
 
-- Yisong Wang: `yswang@gzu.edu.cn`
 - Shiming Chen: `gchenshiming@gmail.com`
+- Yisong Wang: `yswang@gzu.edu.cn`
 
 <!-- TODO: Add the confirmed open-source license and a link to the LICENSE file. -->
