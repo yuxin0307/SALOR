@@ -4,7 +4,7 @@
 
 ### From Local to Object: Spatially Aware Reasoning for Training-Free Open-Vocabulary Semantic Segmentation
 
-**Yuxin Yang · Yutang Jin · Rui Ma · Xianglong Wang · Yisong Wang · Shiming Chen**
+**Yuxin Yang · Yutang Jin · Rui Ma · Xianglong Wang · Shiming Chen · Yisong Wang **
 
 Guizhou University · Mohamed bin Zayed University of Artificial Intelligence
 
@@ -45,42 +45,11 @@ Existing CLIP-based segmentation methods often suffer from fragmented intra-obje
 </p>
 <p align="center"><em>Overall architecture of SALOR.</em></p>
 
-SALOR consists of two complementary modules:
-
-### A. Patch Relation Refinement (PRR)
-
-PRR improves spatial coherence among image patches through two components:
-
-- **Procrustes Relation Fusion (PRF):** Aligns keys with queries via orthogonal Procrustes alignment, then fuses Q–K and K–K relations with a Gaussian spatial prior.
-- **Graph Relation Propagation (GRP):** Constructs an RGB boundary-weighted eight-neighbor graph and combines multi-step random-walk probabilities with feature affinity to refine attention relations through residual propagation.
-
-### B. Part-Guided Neuro-Symbolic Reasoning (PNSR)
-
-PNSR uses a fixed category–part knowledge base to refine initial category responses through two components:
-
-- **Part Evidence Modeling (PEM):** Estimates local visual support for object parts and evaluates their semantic reliability relative to competing categories.
-- **Logical Class Refinement (LCR):** Incorporates reliability-weighted part-to-class logical constraints into an inference objective, with an anchoring term to preserve the initial vision–language predictions.
-
-The refined category responses are transferred back to the original text-query responses to produce the final pixel-level segmentation. Logical refinement updates only the category responses, not the model parameters.
-
 ## Main Results
 
 ### Quantitative Comparison
 
-Mean intersection over union (mIoU, %) using CLIP ViT-B/16, as reported in Table I of the paper. Selected comparison methods without auxiliary visual backbones are shown below.
-
-| Method | VOC21 | PC60 | Object | VOC20 | PC59 | Stuff | City | ADE | Avg. |
-|:--|--:|--:|--:|--:|--:|--:|--:|--:|--:|
-| GEM | 58.7 | 32.0 | 32.9 | 81.7 | 32.6 | 23.9 | 32.6 | 16.9 | 38.9 |
-| ClearCLIP | 51.8 | 32.6 | 33.0 | 80.9 | 35.9 | 23.9 | 30.0 | 16.7 | 38.1 |
-| SCLIP* | 59.1 | 30.4 | 30.5 | 80.4 | 34.1 | 22.4 | 32.2 | 16.1 | 38.2 |
-| SFP* | 56.8 | 32.3 | 32.1 | 83.4 | 36.0 | 24.0 | 34.1 | 18.1 | 39.6 |
-| NACLIP* | 58.9 | 32.2 | 33.2 | 79.7 | 35.2 | 23.2 | 35.5 | 17.4 | 39.4 |
-| NACLIP+RAG* | 60.3 | 33.5 | 34.6 | 81.8 | 36.0 | 23.7 | 36.2 | 18.1 | 40.5 |
-| CLIPtrase | 50.9 | 29.9 | **43.6** | 81.0 | 33.8 | 22.8 | 21.3 | 16.4 | 37.5 |
-| **SALOR (Ours)** | **62.3** | **35.2** | 33.7 | **83.8** | **36.8** | **24.3** | **36.8** | **18.5** | **41.4** |
-
-\* Results reproduced in the paper. Avg. is the unweighted mean across the eight settings. VOC21, PC60, and Object include background; the other five settings exclude background. Bold denotes the best result in each column among the displayed methods.
+\*  Avg. is the unweighted mean across the eight settings. VOC21, PC60, and Object include background; the other five settings exclude background. Bold denotes the best result in each column among the displayed methods.
 
 SALOR improves average mIoU over the reproduced NACLIP baseline by **2.0 percentage points** and over SFP by **1.8 percentage points**. It also achieves **66.2% average pixel accuracy**, compared with 64.9% for both NACLIP and SFP (Table II).
 
@@ -121,11 +90,6 @@ The exact installation, inference, and evaluation commands should follow the rel
 
 For reproducibility, the longer/shorter image-side limits are (2048, 336) pixels for all settings except Cityscapes, which uses (2048, 560). Images are resized while preserving their aspect ratios. See Appendix A–C of the paper for the full evaluation protocol and parameter settings.
 
-### Category–Part Knowledge Base
-
-The knowledge base is constructed offline and remains fixed during inference. A language model generates eight candidate parts per category, and CLIP-based semantic and visual evidence, including pseudo-labels on training-split images, guides the selection of up to four diverse, visually distinguishable parts. Ground-truth segmentation annotations are not used in this selection process.
-
-For example, the selected parts for `car` are `car door`, `windshield`, `side mirror`, and `license plate`. Classes without valid parts remain in the category prediction process but are not directly constrained by part-based rules. See Appendix D for the construction procedure.
 
 ## Citation
 
