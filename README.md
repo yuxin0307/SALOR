@@ -72,7 +72,7 @@ cd SALOR
 
 ### Environment
 
-The paper uses pretrained OpenAI CLIP and MMSegmentation's `IoUMetric` for evaluation. The reported experiments were conducted on an NVIDIA A100 80GB PCIe GPU with a batch size of 1. This is the reported experimental hardware, not a minimum GPU memory requirement.
+The paper uses pretrained OpenAI CLIP and MMSegmentation's `IoUMetric` for evaluation. The reported experiments were conducted on an NVIDIA A100 40GB PCIe GPU with a batch size of 1. This is the reported experimental hardware, not a minimum GPU memory requirement.
 
 <!-- TODO: Add the tested Python, PyTorch, CUDA, and MMSegmentation versions and the actual dependency installation commands. -->
 
