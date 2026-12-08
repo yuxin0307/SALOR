@@ -4,9 +4,9 @@
 
 ### From Local to Object: Spatially Aware Reasoning for Training-Free Open-Vocabulary Semantic Segmentation
 
-**Yuxin Yang · Yutang Jin · Rui Ma · Xianglong Wang · Shiming Chen · Yisong Wang **
+**Yuxin Yang · Yutang Jin · Rui Ma · Xianglong Wang · Shiming Chen · Yisong Wang ·  Xinge You **
 
-Guizhou University · Mohamed bin Zayed University of Artificial Intelligence
+Guizhou University · Mohamed bin Zayed University of Artificial Intelligence · Huazhong University of Science and Technology
 
 [![Task](https://img.shields.io/badge/Task-Open--Vocabulary%20Segmentation-blue)](#overview)
 [![Training](https://img.shields.io/badge/Training-Free-brightgreen)](#highlights)
