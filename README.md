@@ -2,7 +2,7 @@
 
 # SALOR
 
-### From Local to Object: Spatially Aware Reasoning for Training-Free Open-Vocabulary Semantic Segmentation
+### Spatially Aware  Local-to-Object Reasoning for Training-Free Open-Vocabulary Semantic Segmentation
 
 **Yuxin Yang · Yutang Jin · Rui Ma · Xianglong Wang · Shiming Chen · Yisong Wang ·  Xinge You **
 
