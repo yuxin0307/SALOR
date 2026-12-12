@@ -54,7 +54,7 @@ SALOR improves average mIoU over the reproduced NACLIP baseline by **2.0 percent
 ### Qualitative Comparison
 
 <p align="center">
-  <img src="assets/qualitative.png" width="100%" alt="Qualitative segmentation comparisons across eight evaluation settings">
+  <img src="qualitative.pdf" width="100%" alt="Qualitative segmentation comparisons across eight evaluation settings">
 </p>
 <p align="center"><em>From top to bottom: input image, SCLIP, NACLIP, SALOR, and ground truth.</em></p>
 
