@@ -1,0 +1,206 @@
+{
+    "aeroplane": [
+        "fuselage",
+        "landing gear",
+        "horizontal stabilizer",
+        "engine nacelle"
+    ],
+    "bag": [
+        "main body",
+        "pocket",
+        "base",
+        "handle"
+    ],
+    "bed": [],
+    "bedclothes": [],
+    "bench": [
+        "leg",
+        "seat",
+        "foot",
+        "crossbar"
+    ],
+    "bicycle": [
+        "wheel",
+        "pedal",
+        "handlebar",
+        "frame"
+    ],
+    "bird": [
+        "beak",
+        "tail feather",
+        "leg",
+        "wing"
+    ],
+    "boat": [
+        "hull",
+        "stern",
+        "gunwale",
+        "seat"
+    ],
+    "book": [],
+    "bottle": [
+        "body",
+        "shoulder",
+        "mouth",
+        "base"
+    ],
+    "building": [],
+    "bus": [
+        "windshield",
+        "bumper",
+        "headlight",
+        "destination display"
+    ],
+    "cabinet": [
+        "top panel",
+        "door",
+        "drawer",
+        "base"
+    ],
+    "car": [
+        "headlight",
+        "windshield",
+        "taillight",
+        "wheel"
+    ],
+    "cat": [
+        "tail",
+        "leg",
+        "head",
+        "torso"
+    ],
+    "ceiling": [],
+    "chair": [
+        "frame",
+        "seat",
+        "stretcher",
+        "crossbar"
+    ],
+    "cloth": [],
+    "computer": [],
+    "cow": [
+        "torso",
+        "leg",
+        "tail",
+        "hoof"
+    ],
+    "cup": [],
+    "curtain": [
+        "header",
+        "grommet",
+        "panel",
+        "hem"
+    ],
+    "dog": [
+        "tail",
+        "muzzle",
+        "head",
+        "torso"
+    ],
+    "door": [
+        "frame",
+        "casing",
+        "threshold",
+        "handle"
+    ],
+    "fence": [],
+    "floor": [],
+    "flower": [],
+    "food": [],
+    "grass": [],
+    "ground": [],
+    "horse": [
+        "mane",
+        "leg",
+        "tail",
+        "torso"
+    ],
+    "keyboard": [
+        "casing",
+        "function row",
+        "arrow key",
+        "indicator light"
+    ],
+    "light": [],
+    "motorbike": [
+        "handlebar",
+        "headlight",
+        "seat",
+        "fuel tank"
+    ],
+    "mountain": [],
+    "mouse": [
+        "body",
+        "cable",
+        "left button",
+        "grip panel"
+    ],
+    "person": [
+        "face",
+        "head",
+        "neck",
+        "leg"
+    ],
+    "plate": [],
+    "platform": [],
+    "pottedplant": [
+        "pot body",
+        "pot rim",
+        "pot base",
+        "soil"
+    ],
+    "road": [],
+    "rock": [],
+    "sheep": [
+        "hoof",
+        "torso",
+        "fleece",
+        "head"
+    ],
+    "shelves": [],
+    "sidewalk": [],
+    "sign": [],
+    "sky": [],
+    "snow": [],
+    "sofa": [
+        "frame",
+        "seat cushion",
+        "side panel",
+        "backrest"
+    ],
+    "table": [
+        "tabletop",
+        "leg",
+        "support brace",
+        "stretcher"
+    ],
+    "track": [],
+    "train": [
+        "bogie",
+        "carriage body",
+        "window",
+        "coupler"
+    ],
+    "tree": [],
+    "truck": [
+        "door",
+        "headlight",
+        "wheel",
+        "windshield"
+    ],
+    "tvmonitor": [
+        "control button",
+        "bezel",
+        "power indicator",
+        "screen"
+    ],
+    "wall": [],
+    "water": [],
+    "window": [
+        "frame",
+        "jamb",
+        "casing",
+        "pane"
+    ],
+    "wood": []
+}
