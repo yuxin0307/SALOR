@@ -26,7 +26,7 @@ Guizhou University · Mohamed bin Zayed University of Artificial Intelligence ·
 Existing CLIP-based segmentation methods often suffer from fragmented intra-object representations, cross-boundary interference, and ambiguous category predictions arising from partial visual evidence and shared object parts. SALOR addresses these challenges by refining spatial patch relations and explicitly evaluating the discriminative contribution of local part evidence to category predictions.
 
 <p align="center">
-  <img src="assets/motivation.pdf" width="95%" alt="Motivation and performance overview of SALOR">
+  <img src="motivation.pdf" width="95%" alt="Motivation and performance overview of SALOR">
 </p>
 <p align="center"><em>Motivation and performance overview of SALOR.</em></p>
 
@@ -41,7 +41,7 @@ Existing CLIP-based segmentation methods often suffer from fragmented intra-obje
 ## Method
 
 <p align="center">
-  <img src="assets/framework.pdf" width="100%" alt="SALOR framework with Patch Relation Refinement and Part-Guided Neuro-Symbolic Reasoning">
+  <img src="overview.pdf" width="100%" alt="SALOR framework with Patch Relation Refinement and Part-Guided Neuro-Symbolic Reasoning">
 </p>
 <p align="center"><em>Overall architecture of SALOR.</em></p>
 
