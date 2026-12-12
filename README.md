@@ -83,7 +83,7 @@ If you find SALOR useful in your research, please consider citing our work. The 
 
 ```bibtex
 @unpublished{yangSALOR,
-  title  = {From Local to Object: Spatially Aware Reasoning for Training-Free Open-Vocabulary Semantic Segmentation},
+  title  = {Spatially Aware Local-to-Object Reasoning for Training-Free Open-Vocabulary Semantic Segmentation},
   author = {Yang, Yuxin and Jin, Yutang and Ma, Rui and Wang, Xianglong and Wang, Yisong and Chen, Shiming},
   note   = {Manuscript}
 }
