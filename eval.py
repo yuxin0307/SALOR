@@ -14,7 +14,7 @@ import salor_model  # register model and diagnostic hook
 
 def main():
     parser = argparse.ArgumentParser(description='SALOR: PA-QK/KK + Gaussian Omega + RGB8 RW3 + upward projection')
-    parser.add_argument('--config', default=str(ROOT / 'configs/cfg_voc21_salor.py'))
+    parser.add_argument('--config', default=str(ROOT / 'configs/voc21.py'))
     parser.add_argument('--work-dir', default=str(ROOT / 'work_dirs/voc21'))
     parser.add_argument('--data-root', required=True, help='Path to VOCdevkit/VOC2012')
     parser.add_argument('--checkpoint', required=True, help='Path to CLIP ViT-B/16 checkpoint')
