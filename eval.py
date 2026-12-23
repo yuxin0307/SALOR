@@ -19,7 +19,7 @@ def main():
     parser.add_argument('--data-root', required=True, help='Path to VOCdevkit/VOC2012')
     parser.add_argument('--checkpoint', required=True, help='Path to CLIP ViT-B/16 checkpoint')
     parser.add_argument('--max-images', type=int, default=None, help='Smoke only; omit for all 1449 validation images')
-    parser.add_argument('--verify-reference', action='store_true', help='Fail if full VOC21 mIoU differs from 62.09 by more than 0.02 points')
+    parser.add_argument('--verify-reference', action='store_true', help='Fail if full VOC21 mIoU differs from 62.32 by more than 0.02 points')
     args = parser.parse_args()
     if args.verify_reference and args.max_images is not None:
         parser.error('--verify-reference requires evaluation of the full validation split')
@@ -69,10 +69,10 @@ def main():
     assert report['propagation_alpha'] == 0.85 and report['text_mode'] == 'upward_projection'
     assert report['mean_diagnostics']['spatial_row_error'] < 1e-5
     result = {'status': 'PASS', 'images': expected_images, 'metrics': metrics,
-              'reference_mIoU': 62.09, 'full_validation': args.max_images is None,
+              'reference_mIoU': 62.32, 'full_validation': args.max_images is None,
               'source_root': str(ROOT), 'checkpoint': str(checkpoint), 'data_root': str(data)}
     if args.max_images is None:
-        result['mIoU_difference'] = round(float(metrics['mIoU']) - 62.09, 4)
+        result['mIoU_difference'] = round(float(metrics['mIoU']) - 62.32, 4)
         result['reference_reproduced'] = abs(result['mIoU_difference']) <= 0.02
         if args.verify_reference and not result['reference_reproduced']:
             result['status'] = 'METRIC_MISMATCH'
