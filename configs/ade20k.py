@@ -1,6 +1,6 @@
 _base_ = '../_base_/salor.py'
 
-benchmark = dict(name='ade20k', images=2000, reference_miou=17.53)
+benchmark = dict(name='ade20k', images=2000)
 
 model = dict(
     name_path='configs/cls_ade20k.txt',
