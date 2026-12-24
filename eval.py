@@ -19,8 +19,8 @@ def main():
     parser.add_argument('--data-root', required=True, help='Path to VOCdevkit/VOC2012')
     parser.add_argument('--checkpoint', required=True, help='Path to CLIP ViT-B/16 checkpoint')
     parser.add_argument('--max-images', type=int, default=None, help='Smoke only; omit for all 1449 validation images')
-    args = parser.parse_args()
-    if args.verify_reference and args.max_images is not None:
+        args = parser.parse_args()
+    cfg = Config.fromfile(args.config)
     cfg.work_dir = str(Path(args.work_dir).resolve())
     work = Path(cfg.work_dir)
     if (work / 'salor_diagnostics.json').exists():
