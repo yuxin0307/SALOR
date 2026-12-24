@@ -1,6 +1,6 @@
 _base_ = '../_base_/salor.py'
 
-benchmark = dict(name='coco_object', images=5000, reference_miou=32.73)
+benchmark = dict(name='coco_object', images=5000)
 
 model = dict(
     name_path='configs/cls_coco_object.txt',
