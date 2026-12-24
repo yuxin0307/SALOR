@@ -69,7 +69,7 @@ def main():
     assert report['propagation_alpha'] == 0.85 and report['text_mode'] == 'upward_projection'
     assert report['mean_diagnostics']['spatial_row_error'] < 1e-5
     result = {'status': 'PASS', 'images': expected_images, 'metrics': metrics,
-              'reference_mIoU': reference_mIoU, 'full_validation': args.max_images is None,
+              'full_validation': args.max_images is None,
               'source_root': str(ROOT), 'checkpoint': str(checkpoint), 'data_root': str(data)}
     if args.max_images is None:
         result['mIoU_difference'] = round(float(metrics['mIoU']))
